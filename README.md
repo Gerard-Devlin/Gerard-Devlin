@@ -35,7 +35,7 @@ An **offline-first scientific writing workspace** designed for researchers and s
 
 ### 📄 Publications
 
-- [![ICLR 2027](https://img.shields.io/badge/ICLR-2027-4b44ce?style=flat-square)](https://openreview.net/forum?id=JTISUDVXnr) **[DOVE: D-Optimal Visual Evidence for Extreme Video Token Compression](https://openreview.net/forum?id=JTISUDVXnr)** ｜ [Paper](https://openreview.net/forum?id=JTISUDVXnr) ｜ [Code](https://github.com/Gerard-Devlin/DOVE)
+- **[ICLR 2027]** DOVE: D-Optimal Visual Evidence for Extreme Video Token Compression  [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8c1b13?style=flat-square)](https://openreview.net/forum?id=JTISUDVXnr) [![Code](https://img.shields.io/badge/GitHub-Code-181717?style=flat-square&logo=github)](https://github.com/Gerard-Devlin/DOVE)
 
 ------
 
