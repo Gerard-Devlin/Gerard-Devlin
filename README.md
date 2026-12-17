@@ -33,6 +33,12 @@ An **offline-first scientific writing workspace** designed for researchers and s
 
 ------
 
+### 📄 Publications
+
+- [![ICLR 2027](https://img.shields.io/badge/ICLR-2027-4b44ce?style=flat-square)](https://openreview.net/forum?id=JTISUDVXnr) **[DOVE: D-Optimal Visual Evidence for Extreme Video Token Compression](https://openreview.net/forum?id=JTISUDVXnr)** ｜ [Paper](https://openreview.net/forum?id=JTISUDVXnr) ｜ [Code](https://github.com/Gerard-Devlin/DOVE)
+
+------
+
 ### 🌱 Beyond Research
 
 I enjoy building research tools and developer systems at the intersection of **AI, scientific computing, and human-computer interaction.**
