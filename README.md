@@ -2,7 +2,7 @@
 
 ![Less computation, more intelligence.](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=58A6FF&width=415&height=32&lines=Less+computation%2C+more+intelligence.)
 
-🎓 <img src="./assets/logos/ecust.png" height="16" alt=""> [ECUST](https://www.ecust.edu.cn/) undergraduate · Research intern @ <img src="./assets/logos/microsoft.png" height="14" alt=""> [MSRA](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/) (previously @ <img src="./assets/logos/westlake.png" height="16" alt=""> [Westlake](https://medai.lab.westlake.edu.cn/)) · Collaborator @ <img src="./assets/logos/uiuc.png" height="15" alt=""> [UIUC Rehg Lab](https://rehg.org/)
+🎓 <img src="./assets/logos/ecust.png" height="16" alt=""> [ECUST](https://www.ecust.edu.cn/) undergraduate · Research intern @ <img src="./assets/logos/microsoft.png" height="14" alt=""> [MSRA](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/) (previously @ <img src="./assets/logos/hhs-robotics.png" height="15" alt=""> [HHS Robotics](https://www.hhsrobotics.cn/), <img src="./assets/logos/westlake.png" height="16" alt=""> [Westlake](https://medai.lab.westlake.edu.cn/)) · Collaborator @ <img src="./assets/logos/uiuc.png" height="15" alt=""> [UIUC Rehg Lab](https://rehg.org/)
 
 ## 🔍 Research Interests
 
