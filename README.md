@@ -1,76 +1,34 @@
-<h1 align="center"> Hi there 👋</h1>
+# Hi, I'm Youwen Xu (Devlin) 👋
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=58A6FF&width=1000&lines=I'm+Devlin.;An+undergraduate+researcher+working+on+multimodal+AI+and+efficient+inference.)](https://git.io/typing-svg)
+Less computation, more intelligence.
 
-------
+🎓 CS undergraduate at <img src="./assets/logos/ecust.png" height="16" alt=""> [ECUST](https://www.ecust.edu.cn/) · Research intern at <img src="./assets/logos/microsoft.png" height="14" alt=""> [Microsoft Research Asia](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/)<br>
+🔬 I collaborate with the <img src="./assets/logos/uiuc.png" height="15" alt=""> [Rehg Lab at UIUC](https://rehg.org/) and am advised by Prof. [Yefeng Zheng](https://en.westlake.edu.cn/faculty/yefeng-zheng.html) at <img src="./assets/logos/westlake.png" height="16" alt=""> [Westlake University](https://medai.lab.westlake.edu.cn/).
 
-### 🔬 Research Interests
+## 🔍 Research Interests
 
-* LLMs and MLLMs
-* Agentic Reasoning and Multi-Agent Systems
-* Efficient Multimodal Inference and Optimization
+How much visual information does a model need to understand a video or guide a robot? I study which visual tokens to keep and how much computation to spend on each one.
 
-------
+`Video Understanding` · `Vision-Language-Action Models` · `Efficient Inference`
 
-### 📌 Skills
+## 📄 Selected Research
 
-[![languages](https://skillicons.dev/icons?i=pytorch,py,docker,react,electron,cpp,latex,linux,mysql,git)](https://skillicons.dev/)
+- **[DOVE](https://openreview.net/forum?id=JTISUDVXnr)** (**ICLR 2027**) — D-Optimal Visual Evidence for Extreme Video Token Compression. [[Project]](https://gerard-devlin.github.io/DOVE/) [[Code]](https://github.com/Gerard-Devlin/DOVE)
+- **[CLOSURE-VLA](https://arxiv.org/abs/2612.05230)** — Narrow Visual States for Efficient Robot Policies. [[Project]](https://gerard-devlin.github.io/CLOSURE/) [[Code]](https://github.com/Gerard-Devlin/CLOSURE) [[Weights]](https://huggingface.co/GerardDevlin/CLOSURE-weights)
 
-------
+## 🛠️ Open Source
 
-### 🛠️ Selected Works
+- **[ClaudePrism](https://github.com/delibae/claude-prism)** [![GitHub stars](https://img.shields.io/github/stars/delibae/claude-prism?style=social)](https://github.com/delibae/claude-prism/stargazers) — An offline-first workspace for writing LaTeX papers, running Python experiments, and revising drafts with AI.
 
-#### [ClaudePrism](https://github.com/delibae/claude-prism) [![GitHub Repo stars](https://img.shields.io/github/stars/delibae/claude-prism?style=social)](https://github.com/delibae/claude-prism/stargazers)
+## 📫 Let's Connect
 
-![License](https://img.shields.io/github/license/delibae/claude-prism?style=flat-square)
+[Website](https://gerard-devlin.github.io/simple/) · [LinkedIn](https://www.linkedin.com/in/xuyouwen/) · [Email](mailto:alwenxuyouwen@gmail.com)
 
-An **offline-first scientific writing workspace** designed for researchers and students working with LaTeX, Python, and scientific documents.
+---
 
-- Offline-first research workflow
-- LaTeX and scientific document support
-- Python-integrated experimentation
-- AI-assisted academic writing
-
-------
-
-### 📄 Publications
-
-- **[ICLR 2027]** DOVE: D-Optimal Visual Evidence for Extreme Video Token Compression  [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8c1b13?style=flat-square)](https://openreview.net/forum?id=JTISUDVXnr) [![Code](https://img.shields.io/badge/GitHub-Code-181717?style=flat-square&logo=github)](https://github.com/Gerard-Devlin/DOVE)
-
-------
-
-### 🌱 Beyond Research
-
-I enjoy building research tools and developer systems at the intersection of **AI, scientific computing, and human-computer interaction.**
-
-------
-
-### 💌 Contact Me
-
-
-[![GitHub](https://img.shields.io/badge/GitHub-De-181717?style=flat-square&logo=github)](https://github.com/Gerard-Devlin)
-[![Email](https://img.shields.io/badge/Email-Devlin-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:alwenxuyouwen@gmail.com)
-
-Feel free to reach out for discussions on **Video LLMs, efficient multimodal inference, AI agents, or research collaboration.**
-
-
-------
 <div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gerard-Devlin&theme=github_dark" width="850" alt="GitHub contributions">
 
-  <img
-    src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gerard-Devlin&theme=github_dark"
-    width="850"
-  />
-
-  
-
-  <img
-    src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gerard-Devlin&theme=github_dark"
-    width="420"
-  />
-  <img
-    src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Gerard-Devlin&theme=github_dark&utcOffset=8"
-    width="420"
-  />
-
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gerard-Devlin&theme=github_dark" width="420" alt="GitHub stats">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Gerard-Devlin&theme=github_dark&utcOffset=8" width="420" alt="Commits by hour (UTC+8)">
 </div>
