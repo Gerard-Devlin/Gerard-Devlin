@@ -6,14 +6,16 @@
 
 ## 🔍 Research Interests
 
-I study **efficient multimodal inference** through D-optimal token selection for video understanding and mixed-width visual representations for robot policies. I’m also interested in how AI agents can discover and evaluate new inference algorithms.
+I study how to scale **multimodal intelligence** under computational constraints, with a particular interest in **AI-driven algorithm discovery**.
 
 `Video Understanding` · `AI4AI` · `Efficient Inference`
 
 ## 📄 Selected Research
 
-- **[DOVE](https://openreview.net/forum?id=JTISUDVXnr)** **「ICLR 2027」** — D-Optimal Visual Evidence for Extreme Video Token Compression. [[Project]](https://gerard-devlin.github.io/DOVE/) [[Code]](https://github.com/Gerard-Devlin/DOVE)
-- **[CLOSURE-VLA](https://arxiv.org/abs/2612.05230)** — Narrow Visual States for Efficient Robot Policies. [[Project]](https://gerard-devlin.github.io/CLOSURE/) [[Code]](https://github.com/Gerard-Devlin/CLOSURE) [[Weights]](https://huggingface.co/GerardDevlin/CLOSURE-weights)
+- **[DOVE](https://openreview.net/forum?id=JTISUDVXnr)** **「ICLR 2027」** — D-Optimal Visual Evidence for Extreme Video Token Compression.<br>
+  [![OpenReview](https://img.shields.io/badge/OpenReview-8C1B13?style=flat-square)](https://openreview.net/forum?id=JTISUDVXnr) [![Project](https://img.shields.io/badge/Project-286859?style=flat-square&logo=githubpages&logoColor=white)](https://gerard-devlin.github.io/DOVE/) [![Code](https://img.shields.io/badge/Code-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/Gerard-Devlin/DOVE)
+- **[CLOSURE-VLA](https://arxiv.org/abs/2612.05230)** — Narrow Visual States for Efficient Robot Policies.<br>
+  [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.05230) [![Project](https://img.shields.io/badge/Project-286859?style=flat-square&logo=githubpages&logoColor=white)](https://gerard-devlin.github.io/CLOSURE/) [![Code](https://img.shields.io/badge/Code-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/Gerard-Devlin/CLOSURE) [![Weights](https://img.shields.io/badge/Weights-594476?style=flat-square&logo=huggingface&logoColor=white)](https://huggingface.co/GerardDevlin/CLOSURE-weights)
 
 ## 🛠️ Open Source
 
