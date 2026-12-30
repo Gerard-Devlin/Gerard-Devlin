@@ -3,7 +3,7 @@
 Less computation, more intelligence.
 
 🎓 CS undergraduate at <img src="./assets/logos/ecust.png" height="16" alt=""> [ECUST](https://www.ecust.edu.cn/) · Research intern at <img src="./assets/logos/microsoft.png" height="14" alt=""> [Microsoft Research Asia](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/)<br>
-🔬 I collaborate with the <img src="./assets/logos/uiuc.png" height="15" alt=""> [Rehg Lab at UIUC](https://rehg.org/) and am advised by Prof. [Yefeng Zheng](https://en.westlake.edu.cn/faculty/yefeng-zheng.html) at <img src="./assets/logos/westlake.png" height="16" alt=""> [Westlake University](https://medai.lab.westlake.edu.cn/).
+🔬 I collaborate with the <img src="./assets/logos/uiuc.png" height="15" alt=""> [Rehg Lab at UIUC](https://rehg.org/) and previously interned at <img src="./assets/logos/westlake.png" height="16" alt=""> [Westlake University](https://medai.lab.westlake.edu.cn/).
 
 ## 🔍 Research Interests
 
