@@ -2,13 +2,13 @@
 
 ![Less computation, more intelligence.](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=58A6FF&width=415&height=32&lines=Less+computation%2C+more+intelligence.)
 
-🎓 <img src="./assets/logos/ecust.png" height="16" alt=""> [ECUST](https://www.ecust.edu.cn/) undergraduate · Research intern @ <img src="./assets/logos/microsoft.png" height="14" alt=""> [MSRA](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/) (previously @ <img src="./assets/logos/hhs-robotics.png" height="15" alt=""> [HHS Robotics](https://www.hhsrobotics.cn/), <img src="./assets/logos/westlake.png" height="16" alt=""> [Westlake](https://medai.lab.westlake.edu.cn/)) · Collaborator @ <img src="./assets/logos/uiuc.png" height="15" alt=""> [UIUC Rehg Lab](https://rehg.org/)
+🎓 I’m an <a href="https://www.ecust.edu.cn/"><img src="./assets/logos/ecust.png" height="16" alt="">&nbsp;ECUST</a> undergrad interning @ <a href="https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/"><img src="./assets/logos/microsoft.png" height="14" alt="">&nbsp;MSRA</a> (prev. @ <a href="https://www.hhsrobotics.cn/"><img src="./assets/logos/hhs-robotics.png" height="15" alt="">&nbsp;HHS</a> and <a href="https://medai.lab.westlake.edu.cn/"><img src="./assets/logos/westlake.png" height="16" alt="">&nbsp;Westlake</a>) and working with <a href="https://rehg.org/"><img src="./assets/logos/uiuc.png" height="15" alt="">&nbsp;UIUC’s Rehg Lab</a>.
 
 ## 🔍 Research Interests
 
-How much visual information does a model need to understand a video or guide a robot? I study which visual tokens to keep and how much computation to spend on each one.
+I study **efficient multimodal inference** through D-optimal token selection for video understanding and mixed-width visual representations for robot policies. I’m also interested in how AI agents can discover and evaluate new inference algorithms.
 
-`Video Understanding` · `Vision-Language-Action Models` · `Efficient Inference`
+`Video Understanding` · `AI4AI` · `Efficient Inference`
 
 ## 📄 Selected Research
 
