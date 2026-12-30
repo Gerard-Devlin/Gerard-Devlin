@@ -6,7 +6,7 @@
 
 ## 🔍 Research Interests
 
-I study how to scale **multimodal intelligence** under computational constraints, with a particular interest in **AI-driven algorithm discovery**.
+I study how **multimodal reasoning** scales with compute and how to improve model performance under a fixed inference budget.
 
 `Video Understanding` · `AI4AI` · `Efficient Inference`
 
